@@ -1,0 +1,127 @@
+/* PAGE */
+
+.myfav-page {
+  min-height: 100vh;
+  padding: 40px;
+  background: linear-gradient(to bottom, #121212, #000000);
+  color: white;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.myfav-page h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #1db954;
+}
+
+
+/* GRID */
+
+.songs-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+
+/* CARD */
+
+.song-card {
+  background: #181818;
+  padding: 15px;
+  border-radius: 12px;
+  transition: 0.3s;
+  position: relative;
+}
+
+.song-card:hover {
+  background: #282828;
+  transform: translateY(-5px);
+}
+
+
+/* IMAGE WRAPPER */
+
+.song-card img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+
+/* INFO */
+
+.song-info {
+  margin-top: 10px;
+}
+
+.song-info h3 {
+  font-size: 18px;
+}
+
+
+/* AUDIO */
+
+audio {
+  width: 100%;
+  margin-top: 10px;
+}
+
+
+/* ❌ REMOVE BUTTON (SPOTIFY STYLE OVERLAY) */
+
+.remove-btn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+
+  background: rgba(0,0,0,0.7);
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+
+  opacity: 0;
+  transition: 0.3s;
+}
+
+
+/* SHOW ON HOVER */
+
+.song-card:hover .remove-btn {
+  opacity: 1;
+}
+
+
+/* HOVER EFFECT */
+
+.remove-btn:hover {
+  background: red;
+  transform: scale(1.2);
+}
+
+
+/* SCROLLBAR */
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1db954;
+  border-radius: 10px;
+}
+
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+  .songs-grid {
+    grid-template-columns: 1fr;
+  }
+}

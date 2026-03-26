@@ -1,0 +1,41 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background-color: #121212;
+}
+
+.logo {
+  color: #1db954;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+}
+
+.login-btn {
+  background: #1db954;
+  padding: 6px 15px;
+  border-radius: 20px;
+  color: black;
+}
+.login-btn:hover {
+  background: #d71ea9;
+}
+.loggout-btn {
+  background: red;
+  padding: 6px 15px;
+  border-radius: 20px;
+  color: white;
+}
+.loggout-btn:hover {
+  background: #09c959;
+}

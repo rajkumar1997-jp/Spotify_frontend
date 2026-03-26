@@ -1,0 +1,130 @@
+
+.contact-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #121212, #1a1a1a);
+  color: white;
+  font-family: "Poppins", sans-serif;
+  padding-bottom: 60px;
+}
+
+
+.contact-hero {
+  text-align: center;
+  padding: 70px 20px 50px;
+}
+
+.contact-hero h1 {
+  font-size: 80px;
+  margin-bottom: 10px;
+}
+
+.contact-hero p {
+  font-size: 30px;
+  opacity: 0.8;
+}
+
+
+.contact-container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+
+.contact-info h2 {
+  font-size: 55px;
+  margin-bottom: 10px;
+}
+
+.contact-info p {
+  opacity: 0.85;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.info-box {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.info-box span {
+  font-size: 45px;
+}
+
+.info-box h4 {
+  margin: 0;
+  font-size: 25px;
+}
+
+.info-box p {
+  margin: 0;
+  font-size: 25px;
+  opacity: 0.8;
+}
+
+
+.contact-form {
+  background: rgba(255, 255, 255, 0.06);
+  padding: 30px;
+  border-radius: 18px;
+  backdrop-filter: blur(10px);
+}
+
+.contact-form h2 {
+  margin-bottom: 20px;
+}
+
+.contact-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  background: rgba(0, 0, 0, 0.4);
+  border: none;
+  outline: none;
+  padding: 14px;
+  border-radius: 10px;
+  color: white;
+  font-size: 25px;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  color: #aaa;
+}
+
+
+.contact-form button {
+  background: linear-gradient(135deg, #1db954, #00ffcc);
+  border: none;
+  padding: 14px;
+  border-radius: 30px;
+  font-size: 30px;
+  cursor: pointer;
+  font-weight: 600;
+  color: black;
+  transition: 0.3s ease;
+}
+
+.contact-form button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(0, 255, 204, 0.6);
+}
+
+@media (max-width: 900px) {
+  .contact-container {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-hero h1 {
+    font-size: 80px;
+  }
+}
